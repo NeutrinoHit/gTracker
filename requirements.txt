@@ -1,0 +1,8 @@
+matplotlib>=3.8
+pillow>=10
+openpyxl>=3.1
+
+# Optional, only for private Google Sheets via service account:
+gspread>=6
+google-auth>=2
+google-auth-oauthlib>=1.2

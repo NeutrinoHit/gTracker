@@ -1,0 +1,23 @@
+.DS_Store
+.cache/
+__pycache__/
+*.pyc
+
+# Local secrets and downloaded private data
+*.json
+!data/*.example.json
+credentials/
+token.json
+.env
+.env.*
+*.log
+
+# Generated data and media
+data/raw_applications.csv
+data/applications.csv
+data/*.xlsx
+data/*.xlsm
+data/applications_summary.json
+data/city_cache.csv
+data/ne_110m_admin_0_countries.geojson
+output/
