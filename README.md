@@ -1,5 +1,8 @@
 # gTracker
 
+> **Archived.** This repository is no longer maintained here and is kept read-only for reference.
+
+
 Python tools for building animated application maps from tabular data. The
 default use case is a cumulative map of applications by city and date, exported
 as GIF and MP4.
